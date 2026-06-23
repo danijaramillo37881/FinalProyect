@@ -1,0 +1,3 @@
+placa,fecha,entrada,salida,costo,tipoVehiculo,cascos
+1234,2026-06-23,2026-06-23T09:11:51.317856800,,0,CARRO,0
+2345,2026-06-23,2026-06-23T09:12:14.878160,,0,MOTO,2
